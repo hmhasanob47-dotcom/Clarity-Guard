@@ -1,0 +1,6 @@
+{
+  "name": "Clarity Guard",
+  "description": "Smart app blocker, schedule guard, daily screen time limits, and focus lock companion in Bengali and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Clarity Guard</string>
+    <string name="cd_app_logo">Clarity Guard Logo</string>
+    <string name="cd_back">ফিরে যান</string>
+    <string name="cd_settings">সুরক্ষা সেটিংস</string>
+    <string name="cd_remove_app">অ্যাপ সরান</string>
+    <string name="cd_watch_guide">গাইড দেখুন</string>
+
+    <string name="home_live_tagline">নিরাপদ ইন্টারনেট, স্বচ্ছ মন</string>
+    <string name="home_live_badge">LIVE</string>
+    <string name="home_join_group">Join Our Group</string>
+    <string name="home_updated">Updated</string>
+    <string name="home_free_features">ফ্রি ফিচারসমূহ</string>
+
+    <string name="feature_one_time_title">One Time Block</string>
+    <string name="feature_one_time_sub">তাৎক্ষণিক সুরক্ষা</string>
+    <string name="feature_schedule_title">Schedule Block</string>
+    <string name="feature_schedule_sub">রুটিন সিঙ্ক</string>
+    <string name="feature_activity_title">Activity Dashboard</string>
+    <string name="feature_activity_sub">সাপ্তাহিক রিপোর্ট</string>
+    <string name="feature_focus_title">Focus Lock</string>
+    <string name="feature_focus_sub">গভীর মনোযোগ</string>
+
+    <string name="nav_home">HOME</string>
+    <string name="nav_support">Live Support</string>
+    <string name="nav_premium">Premium</string>
+
+    <string name="protection_title">সুরক্ষা সেটিংস</string>
+    <string name="protection_subtitle">আপনার ব্রাউজিং ও ব্যবহারে রাখুন ১০০% নিরাপত্তা</string>
+
+    <string name="schedule_title">Schedule Block</string>
+    <string name="schedule_block_window">BLOCK WINDOW</string>
+    <string name="schedule_start_time">START TIME</string>
+    <string name="schedule_end_time">END TIME</string>
+    <string name="schedule_app_selection">APP SELECTION</string>
+    <string name="schedule_choose_apps">CHOOSE APPS</string>
+    <string name="schedule_select_apps">Select Apps</string>
+    <string name="schedule_block_now">BLOCK NOW</string>
+    <string name="schedule_block_apps">Block Apps</string>
+    <string name="schedule_blocked_apps">BLOCKED APPS</string>
+
+    <string name="app_block_title">App Block</string>
+    <string name="app_block_subtitle">নির্বাচিত অ্যাপ সর্বদা ব্লক থাকবে</string>
+    <string name="app_block_custom_heading">কাস্টম প্যাকেজ যোগ করুন</string>
+    <string name="app_block_guide_prompt">প্যাকেজ নাম বা অ্যাপ ব্লক করতে গাইড টি দেখুন</string>
+    <string name="app_block_package_hint">প্যাকেজ নাম (যেমন: com.example.app)</string>
+    <string name="app_block_add_button">ব্লকলিস্টে যোগ করুন</string>
+    <string name="app_block_known_heading">পরিচিত ক্ষতিকর অ্যাপ ও গেম</string>
+
+    <string name="screen_time_title">অ্যাপ স্ক্রিন টাইম</string>
+    <string name="screen_time_subtitle">প্রতিটি অ্যাপের দৈনিক সময়সীমা নির্ধারণ করুন</string>
+    <string name="screen_time_search_hint">অ্যাপ খুঁজুন...</string>
+    <string name="screen_time_pin_banner">পেইড ইউজার – সময় পরিবর্তন বা বন্ধ করতে PIN লাগবে</string>
+    <string name="screen_time_limit_reached">শেষ</string>
+
+    <string name="accessibility_service_description">Clarity Guard নির্বাচিত অ্যাপ, Shorts/Reels এবং ব্রাউজারের ক্ষতিকর ওয়েবসাইট শনাক্ত করে ব্লক করতে এই সেবাটি ব্যবহার করে। আপনার ব্যক্তিগত ডেটা ডিভাইসের বাইরে পাঠানো হয় না।</string>
+    <string name="device_admin_description">Clarity Guard কে অনিচ্ছাকৃত বা অননুমোদিত আনইনস্টল থেকে রক্ষা করতে এই Device Admin অনুমতি ব্যবহার করা হয়।</string>
+    <string name="website_block_tab">ওয়েবসাইট ব্লক</string>
+    <string name="app_block_tab">অ্যাপ ব্লক</string>
+</resources>
